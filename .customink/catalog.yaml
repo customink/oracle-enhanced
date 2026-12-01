@@ -1,4 +1,5 @@
 name: oracle-enhanced
+language: Ruby
 
 owner: DX # team definitions at https://app.opslevel.com/teams
 
